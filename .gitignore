@@ -1,0 +1,4 @@
+.pixi/
+gen/
+out/
+__pycache__/
